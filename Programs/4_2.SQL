@@ -1,0 +1,15 @@
+SET SERVEROUTPUT ON;
+
+DECLARE
+    I NUMBER := 1;
+BEGIN
+    LOOP
+        DBMS_OUTPUT.PUT_LINE(I);
+        I := I + 1;
+
+        EXIT WHEN I > 100;
+    END LOOP;
+END;
+/
+
+SET SERVEROUTPUT OFF;

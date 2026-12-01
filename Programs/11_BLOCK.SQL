@@ -1,0 +1,7 @@
+/*PL/SQL BLOCK(CALL PROCEDURE)
+
+*/ 
+BEGIN 
+    INC_SAL(&DNO, &PER); 
+END; 
+/ 
